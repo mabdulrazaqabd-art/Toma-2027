@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>إلى فاطمة.. سنة جديدة ٢٠٢٧ ❤️</title>
+  <!-- Google Fonts: Cairo, Tajawal, Amiri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            tajawal: ['Tajawal', 'sans-serif'],
+            amiri: ['Amiri', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --pink-soft: #ffd6e8;
+      --pink-main: #ff7ab6;
+      --pink-deep: #d9387a;
+      --purple-glow: #a855f7;
+      --cream: #fff7fb;
+      --win-border: #c96f98;
+      --win-bar: linear-gradient(90deg, #ff99c8 0%, #f472b6 50%, #c084fc 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      background-color: #050208;
+      color: #fff;
+      user-select: none;
+    }
+
+    /* Scene Wrapper */
+    .scene {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1), transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: scale(1.03);
+      overflow: hidden;
+    }
+
+    .scene.active {
+      opacity: 1;
+      pointer-events: auto;
+      transform: scale(1);
+    }
+
+    /* Pink Transition Wash Overlay */
+    #transition-wash {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(circle at center, #fff0f6 0%, #ff99c8 45%, #c084fc 100%);
+      transition: opacity 0.8s ease;
+    }
+    #transition-wash.show {
+      opacity: 1;
+    }
+
+    /* SCENE 1: Black Magical Bouquet */
+    #scene-1 {
+      background: radial-gradient(circle at 50% 55%, rgba(168, 85, 247, 0.22) 0%, rgba(236, 72, 153, 0.12) 28%, #050208 68%);
+    }
+
+    #bouquet-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .glow-text {
+      text-shadow: 0 0 18px rgba(255, 122, 182, 0.85), 0 0 38px rgba(192, 132, 252, 0.65);
+    }
+
+    .glow-btn {
+      background: linear-gradient(135deg, #ff6fa9 0%, #ec4899 50%, #a855f7 100%);
+      box-shadow: 0 0 24px rgba(236, 72, 153, 0.65), 0 0 48px rgba(168, 85, 247, 0.35), inset 0 1px 0 rgba(255,255,255,0.5);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .glow-btn:hover {
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 0 32px rgba(236, 72, 153, 0.85), 0 0 60px rgba(168, 85, 247, 0.55);
+    }
+    .glow-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* SCENE 2-4: Pastel Pink Vintage Desktop */
+    #scene-desktop {
+      background: linear-gradient(180deg, #ffe4f0 0%, #ffd1e6 32%, #f8d8ff 68%, #ffc8e1 100%);
+      color: #5c1d3d;
+    }
+
+    .desktop-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.25) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.25) 1px, transparent 1px);
+      background-size: 36px 36px;
+      pointer-events: none;
+    }
+
+    /* Fluffy Animated Clouds */
+    .cloud {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.78);
+      border-radius: 999px;
+      filter: blur(0.5px);
+      box-shadow: 0 10px 30px rgba(255, 130, 185, 0.18);
+      pointer-events: none;
+      animation: drift linear infinite;
+    }
+    .cloud::before, .cloud::after {
+      content: '';
+      position: absolute;
+      background: inherit;
+      border-radius: 50%;
+    }
+    .cloud::before { width: 55%; height: 120%; top: -55%; right: 16%; }
+    .cloud::after { width: 42%; height: 95%; top: -40%; left: 16%; }
+
+    @keyframes drift {
+      from { transform: translateX(115vw); }
+      to { transform: translateX(-25vw); }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+
+    @keyframes pulseHeart {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.16); }
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.8); }
+      50% { opacity: 1; transform: scale(1.25); }
+    }
+
+    /* Vintage 3D Pink CRT Computer */
+    .vintage-pc-wrap {
+      animation: floatSlow 5.5s ease-in-out infinite;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    .vintage-pc-wrap:hover {
+      transform: scale(1.04) translateY(-4px);
+    }
+
+    .crt-monitor {
+      width: 280px;
+      max-width: 82vw;
+      background: linear-gradient(145deg, #ffe6f1 0%, #f9b8d4 55%, #ec8cb8 100%);
+      border-radius: 28px;
+      padding: 18px 18px 22px;
+      border: 3px solid #d45d92;
+      box-shadow:
+        0 18px 40px rgba(217, 56, 122, 0.28),
+        inset 0 4px 10px rgba(255, 255, 255, 0.85),
+        inset 0 -8px 16px rgba(190, 50, 110, 0.25);
+      position: relative;
+    }
+
+    .crt-bezel {
+      background: linear-gradient(180deg, #fce7f3 0%, #fbcfe8 100%);
+      border-radius: 18px;
+      padding: 10px;
+      border: 2px solid #e17ea8;
+      box-shadow: inset 0 3px 8px rgba(157, 23, 77, 0.2);
+    }
+
+    .crt-screen {
+      background: radial-gradient(circle at 50% 40%, #3b1330 0%, #1d0818 100%);
+      border-radius: 14px;
+      height: 170px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #a21c5e;
+      box-shadow: inset 0 0 26px rgba(255, 110, 180, 0.45);
+    }
+
+    .crt-scanlines {
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(255, 255, 255, 0.03) 0px,
+        rgba(255, 255, 255, 0.03) 1px,
+        transparent 1px,
+        transparent 3px
+      );
+      pointer-events: none;
+    }
+
+    .crt-neck {
+      width: 90px;
+      height: 16px;
+      margin: -2px auto 0;
+      background: linear-gradient(180deg, #df78a5, #f5b4d0);
+      border-left: 2px solid #c94e84;
+      border-right: 2px solid #c94e84;
+    }
+
+    .crt-base {
+      width: 300px;
+      max-width: 86vw;
+      height: 36px;
+      margin: 0 auto;
+      background: linear-gradient(180deg, #ffd9ea 0%, #f59ec4 100%);
+      border-radius: 10px 10px 20px 20px;
+      border: 3px solid #d45d92;
+      box-shadow: 0 12px 24px rgba(190, 24, 93, 0.22), inset 0 3px 6px rgba(255, 255, 255, 0.75);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+    }
+
+    .crt-slot {
+      width: 66px;
+      height: 6px;
+      background: #8e2455;
+      border-radius: 99px;
+      box-shadow: inset 0 1px 3px rgba(0,0,0,0.45);
+    }
+
+    .keyboard {
+      width: 260px;
+      max-width: 78vw;
+      margin: 10px auto 0;
+      background: linear-gradient(180deg, #fff0f7 0%, #f7bdd7 100%);
+      border: 2.5px solid #d45d92;
+      border-radius: 12px;
+      padding: 7px 9px;
+      display: grid;
+      grid-template-columns: repeat(10, 1fr);
+      gap: 4px;
+      transform: perspective(220px) rotateX(22deg);
+      box-shadow: 0 10px 18px rgba(190, 24, 93, 0.2);
+    }
+    .key {
+      height: 11px;
+      background: #fff9fc;
+      border-radius: 3px;
+      border-bottom: 2px solid #e08ab0;
+    }
+    .key.space { grid-column: span 4; }
+
+    /* Desktop Icons */
+    .desktop-icon {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      padding: 8px;
+      border-radius: 16px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .desktop-icon:hover {
+      background: rgba(255, 255, 255, 0.45);
+      transform: translateY(-3px) scale(1.04);
+    }
+    .desktop-icon-box {
+      width: 62px;
+      height: 62px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #ffffff 0%, #ffe3f0 100%);
+      border: 2.5px solid #e07aa7;
+      box-shadow: 0 8px 18px rgba(217, 56, 122, 0.2), inset 0 2px 4px rgba(255,255,255,0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+    }
+    .desktop-icon-label {
+      background: rgba(255, 255, 255, 0.85);
+      color: #6b1b42;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      border: 1px solid #f4a4c7;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(190, 24, 93, 0.12);
+    }
+
+    /* Vintage Floating Windows */
+    .vintage-window {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.88);
+      opacity: 0;
+      pointer-events: none;
+      width: min(92vw, 580px);
+      max-height: 82vh;
+      background: #fff7fb;
+      border: 3px solid var(--win-border);
+      border-radius: 22px;
+      box-shadow: 0 24px 64px rgba(157, 23, 77, 0.34), 0 0 0 4px rgba(255, 255, 255, 0.55);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: opacity 0.32s ease, transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1);
+      z-index: 40;
+    }
+
+    .vintage-window.open {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .win-titlebar {
+      background: var(--win-bar);
+      color: #fff;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: grab;
+      user-select: none;
+      border-bottom: 2px solid rgba(255, 255, 255, 0.45);
+    }
+    .win-titlebar:active { cursor: grabbing; }
+
+    .win-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(255,255,255,0.85);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .win-btn:hover { transform: scale(1.12); }
+
+    .win-body {
+      padding: 18px;
+      overflow-y: auto;
+      color: #561736;
+    }
+
+    /* SCENE 5: Dreamy Night Sky */
+    #scene-night {
+      background: linear-gradient(180deg, #0b0720 0%, #1c1042 42%, #4a1c5c 76%, #9b3b75 100%);
+    }
+
+    #fireworks-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Custom Scrollbar */
+    .win-body::-webkit-scrollbar { width: 6px; }
+    .win-body::-webkit-scrollbar-track { background: #ffeaf3; border-radius: 99px; }
+    .win-body::-webkit-scrollbar-thumb { background: #f472b6; border-radius: 99px; }
+
+    /* Toast Notification */
+    #toast-msg {
+      position: fixed;
+      top: 64px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px);
+      background: linear-gradient(135deg, #ff6fa9, #c084fc);
+      color: #fff;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      box-shadow: 0 10px 28px rgba(190, 24, 93, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.35s ease;
+      z-index: 9998;
+      white-space: nowrap;
+    }
+    #toast-msg.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Floating Sparkle Burst */
+    .burst-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9990;
+      font-size: 20px;
+      animation: burstFly 1.1s ease-out forwards;
+    }
+    @keyframes burstFly {
+      0% { transform: translate(0, 0) scale(0.7); opacity: 1; }
+      100% { transform: translate(var(--dx), var(--dy)) scale(1.25); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Pink Transition Wash -->
+  <div id="transition-wash"></div>
+
+  <!-- Toast Message -->
+  <div id="toast-msg"></div>
+
+  <!-- ==================== SCENE 1: MAGICAL FLOWER BOUQUET ==================== -->
+  <section id="scene-1" class="scene active flex flex-col items-center justify-end pb-12 px-4">
+    <canvas id="bouquet-canvas"></canvas>
+
+    <!-- Floating Ambient Title & CTA -->
+    <div id="scene1-overlay" class="relative z-10 text-center max-w-2xl mx-auto opacity-0 translate-y-6 transition-all duration-1000">
+      <p class="font-amiri text-3xl sm:text-5xl md:text-5xl font-bold text-pink-100 glow-text leading-relaxed mb-6">
+        إلى أجمل إنسانة في حياتي.. فاطمة ❤️
+      </p>
+      <button onclick="goToDesktop()" class="glow-btn font-cairo text-base sm:text-lg font-bold text-white px-8 py-4 rounded-full border border-pink-200/70 cursor-pointer">
+        اضغطي هنا للدخول إلى عالمنا ✨
+      </button>
+    </div>
+
+    <!-- Subtle Skip Button in corner -->
+    <button id="skip-scene1-btn" onclick="revealScene1Text()" class="fixed top-5 left-5 z-20 text-xs sm:text-sm text-pink-200/80 hover:text-white bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-pink-300/30 transition cursor-pointer">
+      تخطي الانتظار ✨
+    </button>
+  </section>
+
+  <!-- ==================== SCENE 2, 3 & 4: ROMANTIC PINK DESKTOP ==================== -->
+  <section id="scene-desktop" class="scene">
+    <div class="desktop-grid-overlay"></div>
+
+    <!-- Animated Clouds -->
+    <div class="cloud" style="width:160px;height:46px;top:12%;animation-duration:36s;animation-delay:-4s;"></div>
+    <div class="cloud" style="width:120px;height:36px;top:24%;animation-duration:44s;animation-delay:-18s;"></div>
+    <div class="cloud" style="width:185px;height:52px;top:64%;animation-duration:40s;animation-delay:-10s;"></div>
+    <div class="cloud" style="width:130px;height:38px;top:76%;animation-duration:50s;animation-delay:-28s;"></div>
+
+    <!-- Floating Ambient Hearts & Stars Container -->
+    <div id="desktop-decor" class="absolute inset-0 pointer-events-none overflow-hidden"></div>
+
+    <!-- Top Vintage Menu Bar -->
+    <header class="relative z-30 h-11 bg-white/75 backdrop-blur-md border-b-2 border-pink-300/80 px-3 sm:px-6 flex items-center justify-between shadow-sm">
+      <div class="flex items-center gap-2 sm:gap-4">
+        <span class="font-extrabold text-pink-700 text-sm sm:text-base flex items-center gap-1">
+          <span>فاطمة ٢٠٢٧</span>
+          <span style="animation:pulseHeart 1.4s infinite;display:inline-block;">❤️</span>
+        </span>
+        <button onclick="openWindow('win-letter')" class="hidden sm:inline-block text-xs font-bold text-pink-700 hover:bg-pink-100 px-3 py-1 rounded-full transition cursor-pointer">
+          رسالة الحب
+        </button>
+      </div>
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-pink-800">
+        <span class="bg-pink-100/90 px-3 py-1 rounded-full border border-pink-300/70">
+          ٣١ ديسمبر ٢٠٢٦ - ليلة رأس السنة
+        </span>
+        <span id="live-clock" class="hidden md:inline-block bg-white/80 px-2.5 py-1 rounded-full border border-pink-200 text-pink-700"></span>
+      </div>
+    </header>
+
+    <!-- Main Desktop Workspace -->
+    <main class="relative z-20 h-[calc(100%-6.5rem)] w-full flex flex-col lg:flex-row items-center justify-center gap-6 px-4 py-4 overflow-y-auto">
+
+      <!-- Desktop Icons -->
+      <div class="order-2 lg:order-1 grid grid-cols-3 lg:grid-cols-1 gap-2 sm:gap-4 lg:absolute lg:right-6 lg:top-8">
+        <button onclick="openWindow('win-reasons')" class="desktop-icon">
+          <div class="desktop-icon-box">💕</div>
+          <span class="desktop-icon-label">ليش أحبكِ؟</span>
+        </button>
+        <button onclick="openWindow('win-surprise')" class="desktop-icon">
+          <div class="desktop-icon-box">💌</div>
+          <span class="desktop-icon-label">رسالة من قلبي</span>
+        </button>
+        <button onclick="openWindow('win-wishes')" class="desktop-icon">
+          <div class="desktop-icon-box">✨</div>
+          <span class="desktop-icon-label">أمنياتنا 2027</span>
+        </button>
+      </div>
+
+      <!-- Centerpiece: Interactive Vintage Pink CRT Computer -->
+      <div class="order-1 lg:order-2 flex flex-col items-center">
+        <div class="mb-3 bg-white/80 backdrop-blur-sm text-pink-700 text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full border border-pink-300 shadow-sm">
+          اضغطي على الكمبيوتر الوردي لفتح رسالتكِ الخاصة 🎀
+        </div>
+
+        <div class="vintage-pc-wrap" onclick="openLoveLetter()">
+          <div class="crt-monitor">
+            <div class="crt-bezel">
+              <div class="crt-screen">
+                <div class="crt-scanlines"></div>
+                <div class="text-5xl mb-2" style="animation:pulseHeart 1.3s infinite;">💖</div>
+                <div class="text-pink-200 font-bold text-sm tracking-wide mb-2">أهلاً يا فاطمة</div>
+                <span class="bg-pink-500 hover:bg-pink-400 text-white text-xs font-bold px-4 py-1.5 rounded-full shadow-lg border border-pink-200/70 transition">
+                  افتحي الرسالة 💌
+                </span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between mt-3 px-2">
+              <div class="flex gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-400 shadow-inner"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-fuchsia-300 shadow-inner"></span>
+              </div>
+              <span class="text-[11px] font-bold text-pink-800/80">كمبيوتر الحب الوردي</span>
+              <span class="w-3 h-3 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
+            </div>
+          </div>
+          <div class="crt-neck"></div>
+          <div class="crt-base">
+            <span class="text-xs font-bold text-pink-800">٢٠٢٧ ❤️</span>
+            <div class="crt-slot"></div>
+          </div>
+          <div class="keyboard">
+            <div class="key"></div><div class="key"></div><div class="key"></div><div class="key"></div><div class="key"></div>
+            <div class="key"></div><div class="key"></div><div class="key"></div><div class="key"></div><div class="key"></div>
+            <div class="key"></div><div class="key"></div><div class="key space"></div><div class="key"></div><div class="key"></div><div class="key"></div><div class="key"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Taskbar -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 h-14 bg-white/80 backdrop-blur-md border-t-2 border-pink-300/80 px-4 flex items-center justify-between shadow-[0_-4px_20px_rgba(236,72,153,0.16)]">
+      <button onclick="openLoveLetter()" class="bg-pink-100 hover:bg-pink-200 text-pink-800 font-bold text-xs sm:text-sm px-4 py-2 rounded-full border border-pink-300 transition cursor-pointer flex items-center gap-1.5">
+        <span>💌</span>
+        <span>رسالة ٢٠٢٧</span>
+      </button>
+
+      <div class="flex items-center gap-2">
+        <a href="https://youtu.be/Oods3r4krsE?si=VZjQKDFvKwokPwUN" target="_blank" rel="noopener noreferrer" class="bg-white/90 hover:bg-pink-50 text-pink-800 font-bold text-xs sm:text-sm px-3.5 sm:px-4 py-2 rounded-full border border-pink-300 transition flex items-center gap-1.5 shadow-sm">
+          <span>🎵</span>
+          <span>أغنيتنا</span>
+        </a>
+        <button onclick="goToNightScene()" class="glow-btn text-white font-bold text-xs sm:text-sm px-4 sm:px-6 py-2.5 rounded-full border border-pink-100/80 cursor-pointer flex items-center gap-2">
+          <span>المفاجأة الأخيرة</span>
+          <span>✨</span>
+        </button>
+      </div>
+    </footer>
+
+    <!-- ==================== VINTAGE WINDOWS (SCENE 3 & 4) ==================== -->
+
+    <!-- Window: Main Love Letter (Scene 3) -->
+    <div id="win-letter" class="vintage-window">
+      <div class="win-titlebar" data-drag="win-letter">
+        <span class="font-bold text-sm sm:text-base">💌 رسالة خاصة إلى حبيبتي فاطمة</span>
+        <div class="flex items-center gap-1.5">
+          <button onclick="closeWindow('win-letter')" class="win-btn bg-pink-200 text-pink-900">−</button>
+          <button onclick="closeWindow('win-letter')" class="win-btn bg-rose-500 text-white">×</button>
+        </div>
+      </div>
+      <div class="win-body text-center sm:text-right bg-gradient-to-b from-white to-pink-50/70">
+        <div class="font-amiri text-xl sm:text-2xl text-pink-900 leading-loose space-y-3 p-2">
+          <p class="font-bold text-pink-700 text-2xl sm:text-3xl mb-3">انا وانتي وبداية كل عام بذات الشعور بذات الحب بذات العاطفة التي احمُلها لكِ وبتفاصيل حديثك الملفته حبيبتي فاطمة..</p>
+          </p>     في بداية كل عام يتجدد شعور الحب بداخلي لك لضحكاتك .. ونضرة عيناك .. حب لشتات روحك .. وربيع ايامك
+حب لا امل منه قط 
+فكيف لي ان امل من حبك وانا اجدد عهدي مع هذا الحب في بداية كل عام ؟    .</p>
+          <p>    
+كل عام وانتِ هنا
+"في قلبي .. في عقلي .. في روحي .. في طريقي وعيني
+كل عام وانتِ عيدي 
+وعمري ورفيقتي وحبيبتي واطيب صديقة لي 
+كل سنة وانتِ معي 
+في الصباح وفي المساء في العيد ولامس والزمن البعيد ♥️".</p>
+          <p>   .</p>
+          <p>كل عام وأنتِ حبيبتي، وكل عام وأنتِ أجمل أقداري.</p>
+          <p class="font-bold text-rose-600 text-2xl sm:text-3xl pt-2">أحُبكِ يا فاطمة ❤️</p>
+        </div>
+        <div class="mt-5 flex flex-wrap justify-center gap-3">
+          <button onclick="closeWindow('win-letter')" class="bg-pink-100 hover:bg-pink-200 text-pink-800 font-bold text-sm px-5 py-2.5 rounded-full border border-pink-300 transition cursor-pointer">
+            استكشاف الرسائل 💕
+          </button>
+          <button onclick="goToNightScene()" class="glow-btn text-white font-bold text-sm px-6 py-2.5 rounded-full cursor-pointer">
+            المفاجأة الأخيرة ✨
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Window 2: Reasons I Love You -->
+    <div id="win-reasons" class="vintage-window">
+      <div class="win-titlebar" data-drag="win-reasons">
+        <span class="font-bold text-sm sm:text-base">💕 ليش أحبكِ؟</span>
+        <button onclick="closeWindow('win-reasons')" class="win-btn bg-rose-500 text-white">×</button>
+      </div>
+      <div class="win-body text-center">
+        <div class="text-xs font-bold text-pink-600 mb-3" id="reason-counter">السبب ١ من ٥</div>
+        <div class="min-h-[160px] flex items-center justify-center bg-gradient-to-br from-pink-100/90 to-purple-100/80 rounded-2xl border-2 border-pink-200 p-6 shadow-inner mb-5">
+          <p id="reason-text" class="font-amiri text-2xl sm:text-3xl text-pink-900 font-bold leading-relaxed"></p>
+        </div>
+        <button onclick="nextReason()" class="glow-btn text-white font-bold text-sm sm:text-base px-7 py-3 rounded-full cursor-pointer">
+          السبب التالي 💕
+        </button>
+      </div>
+    </div>
+
+    <!-- Window 3: Surprise Love Messages -->
+    <div id="win-surprise" class="vintage-window">
+      <div class="win-titlebar" data-drag="win-surprise">
+        <span class="font-bold text-sm sm:text-base">💌 رسالة من قلبي</span>
+        <button onclick="closeWindow('win-surprise')" class="win-btn bg-rose-500 text-white">×</button>
+      </div>
+      <div class="win-body text-center">
+        <div class="text-6xl mb-3" style="animation:floatSlow 3s ease-in-out infinite;">🫙✨</div>
+        <p class="text-sm font-bold text-pink-700 mb-4">
+          اضغطي على الزر لتفتحين رسالة مفاجئة من قلبي إلج
+        </p>
+        <div id="surprise-box" class="min-h-[110px] flex items-center justify-center bg-white rounded-2xl border-2 border-dashed border-pink-300 p-5 mb-5 shadow-sm">
+          <p id="surprise-text" class="font-amiri text-xl sm:text-2xl text-pink-900 leading-relaxed">
+            لو عاد بيه الزمن راح اختارج كل مره 🤍
+          </p>
+        </div>
+        <button onclick="showSurpriseMessage(event)" class="glow-btn text-white font-bold text-sm sm:text-base px-7 py-3 rounded-full cursor-pointer">
+          افتحي رسالة ثانية 💌
+        </button>
+      </div>
+    </div>
+
+    <!-- Window 4: 2027 Wishes -->
+    <div id="win-wishes" class="vintage-window">
+      <div class="win-titlebar" data-drag="win-wishes">
+        <span class="font-bold text-sm sm:text-base">✨ أمنياتنا في 2027</span>
+        <button onclick="closeWindow('win-wishes')" class="win-btn bg-rose-500 text-white">×</button>
+      </div>
+      <div class="win-body">
+        <p class="text-xs sm:text-sm font-bold text-pink-700 text-center mb-4">
+          اضغطي على كل أمنية حتى تضيء وتتحقق بإذن الله 🌟
+        </p>
+        <ul id="wishes-list" class="space-y-3"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SCENE 5: DREAMY NIGHT SKY SURPRISE ==================== -->
+  <section id="scene-night" class="scene flex flex-col items-center justify-center px-4 py-8 text-center">
+    <canvas id="fireworks-canvas"></canvas>
+
+    <!-- Silhouetted Blooming Flowers SVG at Bottom -->
+    <svg class="fixed bottom-0 inset-x-0 w-full h-28 sm:h-36 pointer-events-none z-10 opacity-90" viewBox="0 0 1200 160" preserveAspectRatio="none">
+      <path d="M0,160 L0,118 Q150,70 300,115 T600,108 T900,120 T1200,98 L1200,160 Z" fill="#14071e" />
+      <g fill="#2b0f3b">
+        <circle cx="90" cy="108" r="14"/><circle cx="112" cy="116" r="10"/>
+        <circle cx="260" cy="104" r="16"/><circle cx="282" cy="112" r="11"/>
+        <circle cx="480" cy="106" r="13"/><circle cx="720" cy="102" r="15"/>
+        <circle cx="960" cy="112" r="14"/><circle cx="1110" cy="100" r="17"/>
+      </g>
+      <g fill="#ff7ab6" opacity="0.45">
+        <circle cx="90" cy="105" r="5"/><circle cx="260" cy="100" r="6"/>
+        <circle cx="720" cy="99" r="5"/><circle cx="1110" cy="96" r="6"/>
+      </g>
+    </svg>
+
+    <div class="relative z-20 max-w-2xl mx-auto bg-black/25 backdrop-blur-sm rounded-3xl border border-pink-300/30 p-6 sm:p-10 shadow-[0_0_50px_rgba(236,72,153,0.22)]">
+      <div class="font-amiri text-xl sm:text-2xl md:text-3xl text-pink-50 leading-loose space-y-3 glow-text">
+        <p class="font-bold text-pink-200 text-2xl sm:text-4xl mb-2">فاطمة حبيبتي..</p>
+        <p>سنة جديدة بدأت، وكل أمنيتي أن تكونين وياي بكل سنوات عمري القادمة.</p>
+        <p> نضحك أكثر، ونفرح أكثر، ونصنع ذكريات تبقى بقلوبنا للأبد.</p>
+        <p>مو بس سنة جديدة، أتمنى عمر جديد وياج.</p>
+        <p>كل عام وأنتِ حبيبتي، وكل عام وأنتِ أجمل شي بحياتي.</p>
+        <p class="font-bold text-pink-300 text-2xl sm:text-4xl pt-2">أحبج   ❤️</p>
+      </div>
+
+      <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="https://youtu.be/Oods3r4krsE?si=VZjQKDFvKwokPwUN" target="_blank" rel="noopener noreferrer" class="bg-pink-500/30 hover:bg-pink-500/45 text-pink-100 font-bold text-sm sm:text-base px-6 py-3.5 rounded-full border border-pink-200/70 backdrop-blur-md transition flex items-center justify-center gap-2">
+          <span>🎵</span>
+          <span>اسمعي الأغنية   </span>
+        </a>
+        <button onclick="launchRomanticFireworks()" class="glow-btn font-bold text-white text-sm sm:text-base px-7 py-3.5 rounded-full border border-pink-200/70 cursor-pointer">
+          أطلقي الألعاب النارية والأمنيات 🎆
+        </button>
+        <button onclick="replayAll()" class="bg-white/15 hover:bg-white/25 text-pink-100 font-bold text-xs sm:text-sm px-5 py-3 rounded-full border border-pink-200/40 backdrop-blur-md transition cursor-pointer">
+          العودة للبداية
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    /* ==================== UTILITIES ==================== */
+    function showToast(msg) {
+      const toast = document.getElementById('toast-msg');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+
+    function spawnHeartBurst(x, y, count = 14) {
+      const emojis = ['❤️', '💖', '💕', '✨', '🌸', '💗'];
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement('span');
+        el.className = 'burst-particle';
+        el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        const angle = (Math.PI * 2 * i) / count + Math.random() * 0.4;
+        const dist = 60 + Math.random() * 110;
+        el.style.left = x + 'px';
+        el.style.top = y + 'px';
+        el.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+        el.style.setProperty('--dy', Math.sin(angle) * dist - 40 + 'px');
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 1100);
+      }
+    }
+
+    function toArabicDigits(str) {
+      return String(str).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+    }
+
+    function updateClock() {
+      const el = document.getElementById('live-clock');
+      if (!el) return;
+      const now = new Date();
+      const h = toArabicDigits(String(now.getHours()).padStart(2, '0'));
+      const m = toArabicDigits(String(now.getMinutes()).padStart(2, '0'));
+      el.textContent = `${h}:${m}`;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    /* ==================== SCENE TRANSITIONS ==================== */
+    function pinkWashTransition(callback) {
+      const wash = document.getElementById('transition-wash');
+      wash.classList.add('show');
+      setTimeout(() => {
+        callback();
+        setTimeout(() => wash.classList.remove('show'), 220);
+      }, 650);
+    }
+
+    function goToDesktop() {
+      pinkWashTransition(() => {
+        document.getElementById('scene-1').classList.remove('active');
+        document.getElementById('scene-night').classList.remove('active');
+        document.getElementById('scene-desktop').classList.add('active');
+        initDesktopDecor();
+      });
+    }
+
+    function goToNightScene() {
+      pinkWashTransition(() => {
+        document.getElementById('scene-desktop').classList.remove('active');
+        document.getElementById('scene-night').classList.add('active');
+        initNightSky();
+        launchRomanticFireworks();
+      });
+    }
+
+    function replayAll() {
+      pinkWashTransition(() => {
+        document.querySelectorAll('.vintage-window').forEach(w => w.classList.remove('open'));
+        document.getElementById('scene-night').classList.remove('active');
+        document.getElementById('scene-desktop').classList.remove('active');
+        document.getElementById('scene-1').classList.add('active');
+        bouquetStartTime = performance.now();
+        bouquetRevealed = false;
+        const overlay = document.getElementById('scene1-overlay');
+        overlay.classList.add('opacity-0', 'translate-y-6');
+        document.getElementById('skip-scene1-btn').style.display = 'block';
+      });
+    }
+
+    /* ==================== SCENE 1: MAGICAL FLOWER BOUQUET CANVAS ==================== */
+    const bCanvas = document.getElementById('bouquet-canvas');
+    const bCtx = bCanvas.getContext('2d');
+    let bouquetStartTime = performance.now();
+    let bouquetRevealed = false;
+    let fireflies = [];
+
+    function resizeBouquetCanvas() {
+      bCanvas.width = window.innerWidth;
+      bCanvas.height = window.innerHeight;
+      fireflies = Array.from({ length: 65 }, () => ({
+        x: Math.random() * bCanvas.width,
+        y: Math.random() * bCanvas.height,
+        r: 1 + Math.random() * 2.4,
+        vx: (Math.random() - 0.5) * 0.45,
+        vy: -0.25 - Math.random() * 0.55,
+        hue: Math.random() > 0.45 ? 325 : 278,
+        phase: Math.random() * Math.PI * 2
+      }));
+    }
+    window.addEventListener('resize', resizeBouquetCanvas);
+    resizeBouquetCanvas();
+
+    function revealScene1Text() {
+      if (bouquetRevealed) return;
+      bouquetRevealed = true;
+      const overlay = document.getElementById('scene1-overlay');
+      overlay.classList.remove('opacity-0', 'translate-y-6');
+      document.getElementById('skip-scene1-btn').style.display = 'none';
+    }
+
+    function drawRose(ctx, x, y, radius, bloom, colorMain, colorInner) {
+      if (bloom <= 0.01) return;
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.shadowColor = colorMain;
+      ctx.shadowBlur = 24 * bloom;
+
+      const layers = 3;
+      for (let l = layers; l >= 1; l--) {
+        const count = l === 3 ? 7 : l === 2 ? 6 : 5;
+        const r = radius * (l / layers) * bloom;
+        ctx.fillStyle = l === 1 ? colorInner : colorMain;
+        ctx.globalAlpha = l === 3 ? 0.85 : l === 2 ? 0.92 : 1;
+        for (let i = 0; i < count; i++) {
+          const angle = (i * Math.PI * 2) / count + l * 0.5 + bloom * 0.25;
+          ctx.save();
+          ctx.rotate(angle);
+          ctx.beginPath();
+          ctx.ellipse(r * 0.55, 0, r * 0.62, r * 0.44, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+      }
+      ctx.fillStyle = '#fff0f7';
+      ctx.globalAlpha = 0.95;
+      ctx.beginPath();
+      ctx.arc(0, 0, Math.max(2, radius * 0.14 * bloom), 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawBouquetFrame(now) {
+      const elapsed = (now - bouquetStartTime) / 1000;
+      const w = bCanvas.width;
+      const h = bCanvas.height;
+      bCtx.clearRect(0, 0, w, h);
+
+      const cx = w / 2;
+      const cy = h * 0.44;
+      const grad = bCtx.createRadialGradient(cx, cy, 10, cx, cy, Math.min(w, h) * 0.48);
+      grad.addColorStop(0, 'rgba(255, 110, 180, 0.24)');
+      grad.addColorStop(0.5, 'rgba(168, 85, 247, 0.12)');
+      grad.addColorStop(1, 'rgba(5, 2, 8, 0)');
+      bCtx.fillStyle = grad;
+      bCtx.fillRect(0, 0, w, h);
+
+      const stemBaseY = Math.min(h * 0.78, cy + 210);
+      const scale = Math.min(w / 460, 1.15);
+      const flowers = [
+        { ox: 0, oy: -68, r: 44, delay: 0.4, c1: '#ff4f9a', c2: '#ffadd2' },
+        { ox: -72, oy: -28, r: 36, delay: 0.7, c1: '#ec4899', c2: '#fbcfe8' },
+        { ox: 72, oy: -28, r: 36, delay: 0.85, c1: '#d946ef', c2: '#f5d0fe' },
+        { ox: -44, oy: -98, r: 32, delay: 1.0, c1: '#a855f7', c2: '#e9d5ff' },
+        { ox: 44, oy: -98, r: 32, delay: 1.15, c1: '#f43f5e', c2: '#fecdd3' },
+        { ox: -102, oy: -72, r: 28, delay: 1.3, c1: '#f472b6', c2: '#fce7f3' },
+        { ox: 102, oy: -72, r: 28, delay: 1.45, c1: '#c084fc', c2: '#f3e8ff' },
+        { ox: 0, oy: -128, r: 30, delay: 1.6, c1: '#ff7ab6', c2: '#fff0f7' }
+      ];
+
+      flowers.forEach(f => {
+        const stemP = Math.min(1, Math.max(0, (elapsed - f.delay * 0.35) / 1.4));
+        const tx = cx + f.ox * scale;
+        const ty = cy + f.oy * scale;
+        const curX = cx + (tx - cx) * stemP;
+        const curY = stemBaseY + (ty - stemBaseY) * stemP;
+
+        bCtx.save();
+        bCtx.strokeStyle = 'rgba(134, 239, 172, 0.55)';
+        bCtx.shadowColor = '#a855f7';
+        bCtx.shadowBlur = 10;
+        bCtx.lineWidth = 3.2 * scale;
+        bCtx.beginPath();
+        bCtx.moveTo(cx, stemBaseY);
+        bCtx.quadraticCurveTo(cx + f.ox * 0.3 * scale, (stemBaseY + ty) / 2, curX, curY);
+        bCtx.stroke();
+        bCtx.restore();
+      });
+
+      const ribP = Math.min(1, Math.max(0, (elapsed - 0.5) / 1));
+      if (ribP > 0) {
+        bCtx.save();
+        bCtx.translate(cx, stemBaseY - 46 * scale);
+        bCtx.fillStyle = `rgba(255, 110, 180, ${0.85 * ribP})`;
+        bCtx.shadowColor = '#ff7ab6';
+        bCtx.shadowBlur = 16;
+        bCtx.beginPath();
+        bCtx.ellipse(-18 * scale, 0, 18 * scale, 8 * scale, -0.25, 0, Math.PI * 2);
+        bCtx.ellipse(18 * scale, 0, 18 * scale, 8 * scale, 0.25, 0, Math.PI * 2);
+        bCtx.fill();
+        bCtx.restore();
+      }
+
+      flowers.forEach(f => {
+        const bloom = Math.min(1, Math.max(0, (elapsed - f.delay) / 1.8));
+        const ease = 1 - Math.pow(1 - bloom, 3);
+        const sway = Math.sin(now * 0.0012 + f.ox) * 3;
+        drawRose(bCtx, cx + f.ox * scale + sway, cy + f.oy * scale, f.r * scale, ease, f.c1, f.c2);
+      });
+
+      fireflies.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.y < -10) {
+          p.y = h + 10;
+          p.x = Math.random() * w;
+        }
+        const alpha = 0.35 + 0.55 * Math.abs(Math.sin(now * 0.002 + p.phase));
+        bCtx.save();
+        bCtx.fillStyle = `hsla(${p.hue}, 100%, 78%, ${alpha})`;
+        bCtx.shadowColor = `hsla(${p.hue}, 100%, 70%, 1)`;
+        bCtx.shadowBlur = 12;
+        bCtx.beginPath();
+        bCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        bCtx.fill();
+        bCtx.restore();
+      });
+
+      if (elapsed > 3.6 && !bouquetRevealed) {
+        revealScene1Text();
+      }
+
+      requestAnimationFrame(drawBouquetFrame);
+    }
+    requestAnimationFrame(drawBouquetFrame);
+
+    /* ==================== SCENE 2-4: DESKTOP DECOR & WINDOWS ==================== */
+    let decorInitialized = false;
+    function initDesktopDecor() {
+      if (decorInitialized) return;
+      decorInitialized = true;
+      const container = document.getElementById('desktop-decor');
+      const items = ['💗', '✨', '🌸', '💖', '⭐', '🌷'];
+      for (let i = 0; i < 22; i++) {
+        const el = document.createElement('span');
+        el.textContent = items[Math.floor(Math.random() * items.length)];
+        el.style.position = 'absolute';
+        el.style.left = Math.random() * 94 + '%';
+        el.style.top = 10 + Math.random() * 78 + '%';
+        el.style.fontSize = 14 + Math.random() * 18 + 'px';
+        el.style.opacity = 0.55 + Math.random() * 0.35;
+        el.style.animation = `twinkle ${2.5 + Math.random() * 3}s ease-in-out ${Math.random() * 2}s infinite`;
+        container.appendChild(el);
+      }
+    }
+
+    let highestZ = 50;
+    function openWindow(id) {
+      const win = document.getElementById(id);
+      if (!win) return;
+      highestZ++;
+      win.style.zIndex = highestZ;
+      win.classList.add('open');
+    }
+
+    function closeWindow(id) {
+      const win = document.getElementById(id);
+      if (win) win.classList.remove('open');
+    }
+
+    function openLoveLetter() {
+      openWindow('win-letter');
+      spawnHeartBurst(window.innerWidth / 2, window.innerHeight / 2, 18);
+    }
+
+    // Draggable windows support
+    document.querySelectorAll('.win-titlebar').forEach(bar => {
+      let dragging = false, startX = 0, startY = 0, origX = 0, origY = 0;
+      const winId = bar.dataset.drag;
+      const win = document.getElementById(winId);
+
+      const startDrag = (clientX, clientY) => {
+        dragging = true;
+        highestZ++;
+        win.style.zIndex = highestZ;
+        const rect = win.getBoundingClientRect();
+        origX = rect.left + rect.width / 2;
+        origY = rect.top + rect.height / 2;
+        startX = clientX;
+        startY = clientY;
+      };
+      const moveDrag = (clientX, clientY) => {
+        if (!dragging) return;
+        win.style.left = origX + (clientX - startX) + 'px';
+        win.style.top = origY + (clientY - startY) + 'px';
+      };
+      const endDrag = () => { dragging = false; };
+
+      bar.addEventListener('mousedown', e => { if (!e.target.closest('button')) startDrag(e.clientX, e.clientY); });
+      window.addEventListener('mousemove', e => moveDrag(e.clientX, e.clientY));
+      window.addEventListener('mouseup', endDrag);
+
+      bar.addEventListener('touchstart', e => {
+        if (!e.target.closest('button')) {
+          const t = e.touches[0];
+          startDrag(t.clientX, t.clientY);
+        }
+      }, { passive: true });
+      window.addEventListener('touchmove', e => {
+        if (dragging) {
+          const t = e.touches[0];
+          moveDrag(t.clientX, t.clientY);
+        }
+      }, { passive: true });
+      window.addEventListener('touchend', endDrag);
+    });
+
+    /* Reasons I Love You (Exact 5 Custom Reasons) */
+    const reasons = [
+      'لان سوالفج تردلي روحي وتكمل يومي 💖',
+      'لان گلبج اطيب وارق گلب شفته بحياتي 💛',
+      'وجودج يمي يخليني احس بالامان والسعاده 🩷',
+      'اهتمامج وحنينج الي خلاني احبج اكثر واكثر 💙',
+      'لان ببساطة انتي فاطمة واجمل اقداري 🤍♥️'
+    ];
+    let reasonIdx = 0;
+    let typeTimer = null;
+
+    function renderReason() {
+      const counter = document.getElementById('reason-counter');
+      const textEl = document.getElementById('reason-text');
+      counter.textContent = `السبب ${toArabicDigits(reasonIdx + 1)} من ${toArabicDigits(reasons.length)}`;
+      const fullText = reasons[reasonIdx];
+      textEl.textContent = '';
+      clearInterval(typeTimer);
+      let i = 0;
+      typeTimer = setInterval(() => {
+        textEl.textContent += fullText[i];
+        i++;
+        if (i >= fullText.length) clearInterval(typeTimer);
+      }, 36);
+    }
+    function nextReason() {
+      reasonIdx = (reasonIdx + 1) % reasons.length;
+      renderReason();
+    }
+    renderReason();
+
+    /* Surprise Messages (Exact 4 Custom Messages) */
+    const surprises = [
+      'لو عاد بيه الزمن راح اختارج كل مره 🤍',
+      'انتي مو بس حبيبتي انتي وطني وروحي وكل الدنيا 🩷♥️',
+      'اتمنى اكون دائماً سبب سعادتج وابتسامتج الحلوة اتوماتي ♥️',
+      'كل عام وانتي اجمل شي صار بحياتي يا اغلى من روحي ♥️♥️'
+    ];
+    let surpriseIdx = 0;
+    function showSurpriseMessage(e) {
+      surpriseIdx = (surpriseIdx + 1) % surprises.length;
+      document.getElementById('surprise-text').textContent = surprises[surpriseIdx];
+      spawnHeartBurst(e.clientX || window.innerWidth / 2, e.clientY || window.innerHeight / 2, 12);
+    }
+
+    /* 2027 Wishes Checklist (Exact 4 Custom Wishes) */
+    const wishesData = [
+      'نبقى سوه ونسولف ونضحك اكثر من اي وقت 💛',
+      'تتحقق كل احلامج واشوفج احلى خريجة 🤍',
+      'تبقى ايامنا كلهه راحه وموده واحترام 💛',
+      'نحتفل بكل السنوات القادمه واحنا اسعد اثنين بالدنيا ♥️🥹'
+    ];
+
+    const wishesList = document.getElementById('wishes-list');
+    wishesData.forEach(text => {
+      const li = document.createElement('li');
+      li.className = 'flex items-center gap-3 p-3.5 rounded-2xl bg-white border-2 border-pink-200 cursor-pointer transition hover:border-pink-400 shadow-sm';
+      li.innerHTML = `
+        <span class="w-7 h-7 rounded-full border-2 border-pink-400 flex items-center justify-center text-sm shrink-0 bg-pink-50 transition">○</span>
+        <span class="font-bold text-sm sm:text-base text-pink-900">${text}</span>
+      `;
+      li.addEventListener('click', e => {
+        const active = li.classList.toggle('bg-gradient-to-l');
+        li.classList.toggle('from-pink-100');
+        li.classList.toggle('to-purple-100');
+        const check = li.querySelector('span');
+        if (active) {
+          check.textContent = '✨';
+          check.classList.add('bg-pink-500', 'text-white', 'border-pink-500');
+          spawnHeartBurst(e.clientX, e.clientY, 10);
+        } else {
+          check.textContent = '○';
+          check.classList.remove('bg-pink-500', 'text-white', 'border-pink-500');
+        }
+      });
+      wishesList.appendChild(li);
+    });
+
+    /* ==================== SCENE 5: NIGHT SKY & FIREWORKS ==================== */
+    const fCanvas = document.getElementById('fireworks-canvas');
+    const fCtx = fCanvas.getContext('2d');
+    let nightStars = [];
+    let fwParticles = [];
+    let nightHearts = [];
+    let nightRunning = false;
+
+    function resizeNightCanvas() {
+      fCanvas.width = window.innerWidth;
+      fCanvas.height = window.innerHeight;
+      nightStars = Array.from({ length: 120 }, () => ({
+        x: Math.random() * fCanvas.width,
+        y: Math.random() * fCanvas.height * 0.78,
+        r: Math.random() * 1.8 + 0.5,
+        phase: Math.random() * Math.PI * 2
+      }));
+      nightHearts = Array.from({ length: 18 }, () => ({
+        x: Math.random() * fCanvas.width,
+        y: Math.random() * fCanvas.height,
+        size: 10 + Math.random() * 14,
+        vy: -0.4 - Math.random() * 0.7,
+        alpha: 0.25 + Math.random() * 0.45
+      }));
+    }
+    window.addEventListener('resize', resizeNightCanvas);
+
+    function launchRomanticFireworks() {
+      const colors = ['#ff7ab6', '#fbcfe8', '#e879f9', '#fde68a', '#f472b6'];
+      for (let b = 0; b < 4; b++) {
+        setTimeout(() => {
+          const cx = fCanvas.width * (0.2 + Math.random() * 0.6);
+          const cy = fCanvas.height * (0.16 + Math.random() * 0.36);
+          const color = colors[Math.floor(Math.random() * colors.length)];
+          for (let i = 0; i < 42; i++) {
+            const angle = (Math.PI * 2 * i) / 42 + Math.random() * 0.15;
+            const speed = 1.5 + Math.random() * 3.8;
+            fwParticles.push({
+              x: cx, y: cy,
+              vx: Math.cos(angle) * speed,
+              vy: Math.sin(angle) * speed,
+              alpha: 1,
+              color,
+              r: 1.8 + Math.random() * 2.2
+            });
+          }
+        }, b * 320);
+      }
+    }
+
+    function initNightSky() {
+      resizeNightCanvas();
+      if (nightRunning) return;
+      nightRunning = true;
+
+      function loop(now) {
+        if (!document.getElementById('scene-night').classList.contains('active')) {
+          nightRunning = false;
+          return;
+        }
+        fCtx.clearRect(0, 0, fCanvas.width, fCanvas.height);
+
+        nightStars.forEach(s => {
+          const a = 0.25 + 0.75 * Math.abs(Math.sin(now * 0.0018 + s.phase));
+          fCtx.fillStyle = `rgba(255, 240, 250, ${a})`;
+          fCtx.beginPath();
+          fCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          fCtx.fill();
+        });
+
+        nightHearts.forEach(h => {
+          h.y += h.vy;
+          if (h.y < -30) {
+            h.y = fCanvas.height + 20;
+            h.x = Math.random() * fCanvas.width;
+          }
+          fCtx.save();
+          fCtx.globalAlpha = h.alpha;
+          fCtx.font = `${h.size}px serif`;
+          fCtx.fillText('💗', h.x, h.y);
+          fCtx.restore();
+        });
+
+        for (let i = fwParticles.length - 1; i >= 0; i--) {
+          const p = fwParticles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.035;
+          p.alpha -= 0.013;
+          if (p.alpha <= 0) {
+            fwParticles.splice(i, 1);
+            continue;
+          }
+          fCtx.save();
+          fCtx.globalAlpha = p.alpha;
+          fCtx.fillStyle = p.color;
+          fCtx.shadowColor = p.color;
+          fCtx.shadowBlur = 12;
+          fCtx.beginPath();
+          fCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          fCtx.fill();
+          fCtx.restore();
+        }
+
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    }
+  </script>
+</body>
+</html>
